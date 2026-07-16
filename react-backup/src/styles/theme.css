@@ -1,0 +1,61 @@
+:root {
+  --primary-blue: #2563EB;
+  --secondary-blue: #60A5FA;
+  --background: #FFFFFF;
+  --accent: #DBEAFE;
+  --border: #E5E7EB;
+  --text-primary: #1E293B;
+  --text-secondary: #64748B;
+  
+  --success: #10B981;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--border);
+}
+
+.azure-sidebar {
+  border-right: 1px solid var(--border);
+  background-color: #FFFFFF;
+}
+
+.azure-navbar {
+  border-bottom: 1px solid var(--border);
+  background-color: #FFFFFF;
+}
+
+.btn-primary {
+  background-color: var(--primary-blue);
+  color: #FFFFFF;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-primary:hover {
+  background-color: #1D4ED8;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+.badge-success {
+  background-color: #D1FAE5;
+  color: #065F46;
+}
+
+.badge-warning {
+  background-color: #FEF3C7;
+  color: #92400E;
+}
+
+.badge-danger {
+  background-color: #FEE2E2;
+  color: #991B1B;
+}
+
+.badge-info {
+  background-color: var(--accent);
+  color: #1E40AF;
+}
